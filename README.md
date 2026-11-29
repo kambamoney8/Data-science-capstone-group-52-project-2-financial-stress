@@ -12,8 +12,8 @@
 | S/N | Full Name | GitHub Username | Assigned Role / Section |
 | :--- | :--- | :--- | :--- |
 | 1 | **[Jephthah Theophilus]** | `@kambamoney8` | Group Leader, Modeling & Presentation |
-| 2 | [Active Member 1 Name] | `@username` | Data Cleaning & Preprocessing |
-| 3 | [Active Member 2 Name] | `@username` | EDA & Feature Engineering |
+| 2 | [Adunmo Theophilus] | `@adunmotheophilus` | Data Cleaning & Preprocessing |
+| 3 | [Adunmo Theophilus] | `@adunmotheophilus` | EDA & Feature Engineering |
 
 ## 📂 Repository Structure
 * `data/` – Raw & cleaned datasets.
